@@ -1,5 +1,6 @@
 ## 🎲 Six Dice Color Yahtzee: Las Vegas Edition
-**A Java Swing implementation of the classic dice game with a colorful twist**. An extra die and colored faces bring new scoring categories - like *Huge Straight, Painted House, Rainbow* and *Flush* - alongside a new section to earn Color Bonus, similar to the classic Ones-Sixes bonus!
+**A Java Swing implementation of the classic dice game with a colorful twist**.
+An extra die and colored faces bring new scoring categories - like *Huge Straight, Painted House, Rainbow* and *Flush* - alongside a new section to earn Color Bonus, similar to the classic Ones-Sixes bonus!
 
 ### 📖 Project Overview
 Experience Yahtzee like never before! This **Java desktop app** brings a Las Vegas theme to the game.  
